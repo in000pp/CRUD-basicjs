@@ -1,0 +1,129 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top left, #f0fdf4, #dcfce7);
+    display: flex;
+    justify-content: center;
+    padding-top: 140px; 
+    margin: 0;
+    min-height: 100vh;
+}
+
+.navbar {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 15px 40px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #3a8551;
+    letter-spacing: -1px;
+    text-transform: lowercase; 
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 800px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0 30px 0;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #3a8551;
+    box-shadow: 0 0 0 3px rgba(58, 133, 81, 0.1);
+}
+
+button#addBtn {
+    padding: 0 30px;
+    background: #3a8551;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(58, 133, 81, 0.2);
+}
+
+button#addBtn:hover {
+    background: #2d6a41;
+    transform: translateY(-2px);
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 80px 1fr 80px;
+    font-weight: bold;
+    padding: 15px;
+    background: #f1f5f9;
+    border-radius: 8px;
+    color: #475569;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: grid;
+    grid-template-columns: 80px 1fr 80px;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+li input[type="checkbox"] {
+    justify-self: center;
+    width: 18px;
+    height: 18px;
+    accent-color: #3a8551;
+}
+
+.done {
+    text-decoration: line-through !important;
+    color: #94a3b8 !important;
+    opacity: 0.6;
+}
+
+.delete-btn {
+    color: #ef4444;
+    cursor: pointer;
+    justify-self: center;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    transform: scale(1.2);
+}
